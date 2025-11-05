@@ -1,0 +1,1 @@
+Simple REST API using Go, Gin and SQLite for CRUD operations.
